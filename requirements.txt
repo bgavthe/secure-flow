@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+prance
+openapi-spec-validator
+pyyaml
+sqlalchemy
+jinja2
+pytest
+httpx
+python-multipart
